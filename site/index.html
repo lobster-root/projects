@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoBsTeR))): мої проєкти</title>
+<meta name="description" content="Мої проєкти: моніторинг сайтів і серверів, документація AWS, застосунки для macOS.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%232f9e5b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#works">До робіт</a>
+
+<header class="hero wrap">
+  <div>
+    <p class="name">LoBsTeR)))</p>
+    <h1>Мої проєкти й навчальні роботи</h1>
+    <p class="lead">Вивчаю кібербезпеку й DevOps. Тут застосунки, які я використовую щодня, і документація, на якій вчуся.</p>
+    <p class="actions"><a class="button" href="#works">Переглянути роботи</a></p>
+  </div>
+  <figure>
+    <img src="assets/devbar.png" width="680" height="992" alt="Панель DevBar: два сайти працюють, в одного прострочений сертифікат, контейнер api має проблему">
+    <figcaption>DevBar, перша з робіт нижче. Docker на знімку: демодані.</figcaption>
+  </figure>
+</header>
+
+<main id="works" class="wrap">
+  <h2>Роботи</h2>
+
+  <article class="work">
+    <div class="text">
+      <h3>DevBar: пульт DevOps для macOS</h3>
+      <p>Іконка в рядку меню показує, чи все гаразд. Щохвилини перевіряє сайти, сертифікати й порти серверів, стежить за збірками GitHub Actions і контейнерами Docker.</p>
+      <ul>
+        <li>Сповіщає, коли сайт чи сервер перестав відповідати і коли знову запрацював.</li>
+        <li>Не здіймає тривогу через одну випадкову помилку: спершу перевіряє вдруге.</li>
+        <li>Запускає, зупиняє й перезапускає контейнери однією кнопкою.</li>
+      </ul>
+      <p class="tech">Swift, SwiftUI, GitHub API, Docker CLI</p>
+    </div>
+    <dl class="figure inputs">
+      <div><dt>site.com</dt><dd>чи відкривається, чи справний сертифікат</dd></div>
+      <div><dt>server.com:22</dt><dd>чи відкритий порт</dd></div>
+      <div><dt>owner/repo</dt><dd>чи пройшла остання збірка</dd></div>
+    </dl>
+  </article>
+
+  <article class="work">
+    <div class="text">
+      <h3>Документація інфраструктури AWS</h3>
+      <p>Навчальний зразок для вигаданого магазину: схема мережі у двох зонах доступності, правила безпеки та покрокова інструкція, як відновити базу даних на потрібний момент.</p>
+      <ul>
+        <li>Без відкритого SSH: доступ лише через Session Manager.</li>
+        <li>Паролі бази зберігаються в Secrets Manager, а не в коді.</li>
+        <li>В інструкції описано і перевірку даних, і шлях назад.</li>
+      </ul>
+      <p class="tech">VPC, EC2, RDS, S3, IAM. Англійською, 3 сторінки</p>
+    </div>
+    <div class="figure"><img src="assets/aws-cover.png" width="1240" height="830" loading="lazy" alt="Схема AWS: балансувальник, група EC2 та база RDS у двох зонах доступності"></div>
+  </article>
+
+  <article class="work">
+    <div class="text">
+      <h3>MacLoad: навантаження Mac на робочому столі</h3>
+      <p>Прозорий блок показує завантаженість процесора, оперативну пам'ять і місце на диску. Дані оновлюються кожні дві секунди.</p>
+      <ul>
+        <li>Лежить під вікнами й не заважає працювати.</li>
+        <li>Дані бере прямо із системи, без сторонніх бібліотек.</li>
+      </ul>
+      <p class="tech">Swift, SwiftUI, WidgetKit</p>
+    </div>
+    <div class="figure"><img class="tile" src="assets/macload.png" width="688" height="328" loading="lazy" alt="Блок MacLoad із двома кільцями: CPU та SSD, демодані"></div>
+  </article>
+
+</main>
+
+<footer class="wrap">
+  <p>Зроблено на чистому HTML і CSS. Перед кожною публікацією сайт проходить автоматичну перевірку.</p>
+</footer>
+</body>
+</html>

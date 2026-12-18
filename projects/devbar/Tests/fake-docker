@@ -1,0 +1,9 @@
+#!/bin/sh
+case "$1 $2" in
+"ps -a")
+echo 'WARNING: not json'
+echo '{"ID":"c3","Names":"db","State":"exited","Status":"Exited (0) 2 hours ago"}'
+echo '{"ID":"b2","Names":"web","State":"running","Status":"Up 2 hours"}'
+echo '{"ID":"a1","Names":"api","State":"running","Status":"Up 1 hour (unhealthy)"}';;
+*bad) echo "No such container: bad" >&2; exit 1;;
+esac
